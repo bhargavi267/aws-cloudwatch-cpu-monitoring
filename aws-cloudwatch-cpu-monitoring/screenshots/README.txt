@@ -1,0 +1,1 @@
+All five supplied screenshots are included here after blurring visible personal/account identifiers, subscription ARN/account ID, email endpoint, EC2 instance ID, public/private IP addresses, and URL tokens where visible. Review before public posting.
